@@ -25,4 +25,4 @@ If future updates introduce optional features that require network access or dat
 
 ## 6. Contact
 If you have any questions about this Privacy Policy or the EyeGuard application, please open an issue on our official GitHub repository:  
-[https://github.com](https://github.com)
+https://github.com/TeamReconnect/EyeGuard-Docs
