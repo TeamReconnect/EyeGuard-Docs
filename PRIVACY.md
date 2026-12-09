@@ -25,5 +25,6 @@ If future updates introduce optional features that require network access or dat
 
 ## 6. Contact
 If you have any questions, feedback, or licensing inquiries regarding EyeGuard, you can reach us via:
+- **Developer:** Stanislav Stjepanović (Team Reconnect)
 - **Email:** teamreconnected@gmail.com
 - **GitHub Issues:** https://github.com/TeamReconnect/EyeGuard-Docs
