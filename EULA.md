@@ -36,4 +36,4 @@ This Agreement is effective until terminated. Your rights under this license wil
 ## 7. Contact
 If you have any questions, feedback, or licensing inquiries regarding EyeGuard, you can reach us via:
 - **Email:** teamreconnected@gmail.com
-https://github.com/TeamReconnect/EyeGuard-Docs
+- **GitHub Issues:** https://github.com/TeamReconnect/EyeGuard-Docs
