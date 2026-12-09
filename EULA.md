@@ -6,8 +6,8 @@
 Please read this End User License Agreement ("Agreement") carefully before installing or using the **EyeGuard** desktop application ("Software"). By downloading, installing, or using the Software, you agree to be bound by the terms of this Agreement.
 
 ## 1. Grant of License (Single Device)
-Team Reconnect grants you a personal, non-exclusive, non-transferable, and revocable license to install and use the Software on **one (1) Windows computer** owned or controlled by you, strictly for personal, non-commercial use. 
-- Commercial, enterprise, or multi-device deployment requires a separate license from Team Reconnect.
+Team Reconnect grants you a non-exclusive, non-transferable, and revocable license to install and use the Software on **one (1) Windows computer** owned or controlled by you, for personal or commercial use.
+- Multi-device or organization-wide deployment requires a separate license for each individual computer on which the Software is installed.
 
 ## 2. Intellectual Property & Restrictions
 The Software is licensed, not sold. All rights, title, and interest in and to the Software (including source code, design, graphics, and user interface) remain the exclusive property of **Team Reconnect** (`Copyright © 2026 Team Reconnect. All rights reserved.`).
