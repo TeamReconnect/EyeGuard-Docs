@@ -24,5 +24,6 @@ EyeGuard makes zero outbound network requests during normal operation.
 If future updates introduce optional features that require network access or data handling, this Privacy Policy will be updated accordingly prior to release.
 
 ## 6. Contact
-If you have any questions about this Privacy Policy or the EyeGuard application, please open an issue on our official GitHub repository:  
-https://github.com/TeamReconnect/EyeGuard-Docs
+If you have any questions, feedback, or licensing inquiries regarding EyeGuard, you can reach us via:
+- **Email:** teamreconnected@gmail.com
+- **GitHub Issues:** https://github.com/TeamReconnect/EyeGuard-Docs
