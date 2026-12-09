@@ -34,5 +34,6 @@ To the maximum extent permitted by applicable law, Team Reconnect shall not be l
 This Agreement is effective until terminated. Your rights under this license will terminate automatically without notice if you fail to comply with any of its terms. Upon termination, you must cease all use of the Software and uninstall all copies from your device.
 
 ## 7. Contact
-For licensing inquiries or support, please open an issue on our official documentation repository:  
+If you have any questions, feedback, or licensing inquiries regarding EyeGuard, you can reach us via:
+- **Email:** teamreconnected@gmail.com
 https://github.com/TeamReconnect/EyeGuard-Docs
