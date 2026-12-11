@@ -10,7 +10,7 @@ Today, thanks to persistence and proper care, I can see well with glasses and co
 
 I tried existing break reminders and screen filter tools, but I wanted something lightweight, completely private, distraction-free, and tailored to real-world computer work — combining gentle warm colour filtering, automatic pause detection, and simple eye relaxation exercises in one clean desktop utility.
 
-So I built **EyeGuard** for myself first, and then decided to share it with anyone else who spends hours in front of a monitor and wants to protect their visual comfort before problems arise.
+So I built **EyeGuard** for myself first, and then decided to share it with anyone else who spends hours in front of a monitor and wants to reduce eye strain and build healthier screen habits.
 
 ---
 
