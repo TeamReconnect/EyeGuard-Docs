@@ -1,28 +1,30 @@
 # EyeGuard — Official Documentation & Support
 
-**EyeGuard** is a lightweight Windows desktop application designed to reduce digital eye strain through smart 20-20-20 break reminders, guided eye exercises, and a flicker-free warm screen filter.
+**EyeGuard** is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
 
-Developed by **Reconnect Dev**.
+**Developer:** Stanislav Stjepanović (Reconnect Dev)
 
----
+## Overview & Capabilities
 
-## Key Features
-- **Smart 20-20-20 Break Reminders:** Customizable work intervals that wait for natural pauses in typing or mouse movement before showing a break prompt.
-- **Guided Eye Exercises:** Seven rotating visual exercises (Figure Eight, Clock Face, Near/Far Focus, Slow Blinking, Palming, Diagonal Gaze, and Cross Scan).
-- **System-Wide Screen Filter:** Flicker-free warm colour temperature, brightness dimmer, and paper-softness contrast filter across multiple displays with smooth day/night transitions.
-- **Auto-Gaming Mode:** Automatically suspends the screen filter and postpones break reminders while fullscreen games are active.
-- **100% Offline & Private:** No accounts, no tracking, and zero network requests. All settings and local break statistics stay strictly on your device.
-- **Multi-Language Support:** Available in English, Croatian, German, Italian, and French.
-
----
+- **Adaptive Break Prompts:** Configurable work timers that detect natural pauses in keyboard or mouse activity before prompting a break.
+- **Visual Eye Exercises:** Seven guided eye relaxation movements (such as Figure Eight, Clock Face, Near/Far Focus, and four additional routines).
+- **Multi-Monitor Screen Filter:** Flicker-free warm colour adjustment, brightness dimming, and gentle contrast transitions across all connected displays.
+- **Automatic Game Detection:** Pauses screen overlays and defers break prompts whenever fullscreen games are running.
+- **Offline & Local-Only:** Operates without user accounts, telemetry, or internet access; preferences stay strictly on your PC.
+- **Localized Interface:** Available in English, Croatian, German, Italian, and French.
 
 ## Legal & Privacy
-- [End User License Agreement (EULA)](./EULA.md)
-- [Privacy Policy](./PRIVACY.md)
 
----
+- [End User License Agreement (English)](./EULA.md)
+- [Licencni ugovor za krajnjeg korisnika (Hrvatski)](./EULA_HR.md)
+- [Privacy Policy (English)](./PRIVACY.md)
+- [Politika privatnosti (Hrvatski)](./PRIVACY_HR.md)
 
 ## Support & Contact
-Have a question, feedback, or need a multi-device commercial license?  
-Please open an issue in the **[Issues](https://github.com/TeamReconnect/EyeGuard-Docs)** tab of this repository.
+
+For general questions, bug reports, or multi-device commercial licensing inquiries:
+
+- **Developer:** Stanislav Stjepanović (Reconnect Dev)
+- **Email:** teamreconnected@gmail.com
+- **GitHub Issues:** [Open a Support Issue] https://github.com/TeamReconnect/EyeGuard-Docs
 
