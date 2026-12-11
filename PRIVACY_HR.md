@@ -31,4 +31,4 @@ Ako imate bilo kakvih pitanja, povratnih informacija ili upita vezanih uz privat
 
 - **Razvojni programer:** Stanislav Stjepanović (Reconnect Dev)
 - **E-pošta:** teamreconnected@gmail.com
-- **GitHub Issues:** https://github.com
+- **GitHub Issues:** https://github.com/TeamReconnect/EyeGuard-Docs
