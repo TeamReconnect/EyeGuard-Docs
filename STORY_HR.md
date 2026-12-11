@@ -10,7 +10,7 @@ Danas, nakon uporne borbe, ponovno dobro vidim uz naočale i radim za računalom
 
 Isprobao sam razne postojeće alate za podsjetnike i filtre zaslona, ali želio sam nešto lagano, potpuno privatno, bez nametljivih obavijesti i prilagođeno stvarnom radu na računalu — aplikaciju koja na jednom mjestu spaja ugodan topli filtar ekrana, pametno prepoznavanje prirodnih pauza i jednostavne vježbe za opuštanje očiju.
 
-Tako sam **EyeGuard** najprije napravio za sebe, a zatim sam ga odlučio podijeliti sa svima koji provode sate pred monitorom i žele na vrijeme čuvati udobnost svojih očiju.
+Tako sam **EyeGuard** najprije napravio za sebe, a zatim sam ga odlučio podijeliti sa svima koji provode sate pred monitorom i žele na vrijeme čuvati svoj vid i smanjiti zamor očiju.
 
 ---
 
