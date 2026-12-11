@@ -17,8 +17,14 @@
 
 - [End User License Agreement (English)](./EULA.md)
 - [Licencni ugovor za krajnjeg korisnika (Hrvatski)](./EULA_HR.md)
+- [Endbenutzer-Lizenzvereinbarung (Deutsch)](./EULA_DE.md)
+- [Contratto di Licenza con l'Utente Finale (Italiano)](./EULA_IT.md)
+- [Contrat de Licence Utilisateur Final (Français)](./EULA_FR.md)
 - [Privacy Policy (English)](./PRIVACY.md)
 - [Politika privatnosti (Hrvatski)](./PRIVACY_HR.md)
+- [Datenschutzerklärung (Deutsch)](./PRIVACY_DE.md)
+- [Informativa sulla Privacy (Italiano)](./PRIVACY_IT.md)
+- [Politique de Confidentialité (Français)](./PRIVACY_FR.md)
 
 ## Support & Contact
 
