@@ -1,6 +1,6 @@
 End User License Agreement (EULA) for EyeGuard
 
-Effective Date: December 10, 2026
+Effective Date: December 11, 2026
 Developer / Publisher: Stanislav Stjepanović (Reconnect Dev)
 Please read this End User License Agreement ("Agreement") carefully before installing or using the EyeGuard: Screen Filter & Break Timer ("EyeGuard", "Software") desktop application. By downloading, installing, or using the Software, you agree to be bound by the terms of this Agreement.
 
@@ -42,6 +42,7 @@ This Agreement is effective until terminated. Your rights under this license wil
 7. Contact
 
 If you have any questions, feedback, or licensing inquiries regarding EyeGuard, you can reach the Developer via:
+
 • Developer: Stanislav Stjepanović (Reconnect Dev)
 • Email: teamreconnected@gmail.com
 • GitHub Issues: https://github.com/TeamReconnect/EyeGuard-Docs
