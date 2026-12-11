@@ -1,5 +1,7 @@
 # EyeGuard — Official Documentation & Support
 
+![EyeGuard — Screen Filter & Break Timer](./eyeguard-preview.png)
+
 **EyeGuard** is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
 
 **Developer:** Stanislav Stjepanović (Reconnect Dev)
