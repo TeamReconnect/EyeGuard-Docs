@@ -1,6 +1,6 @@
 # Why I Built EyeGuard
 
-**Author:** Stanislav Stjepanović (Reconnect Dev)
+**Author:** Reconnect Dev
 
 EyeGuard was not born as a commercial software project — it was born out of a personal, three-year fight to save my eyesight.
 
