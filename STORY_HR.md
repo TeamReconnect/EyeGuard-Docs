@@ -1,6 +1,6 @@
 # Zašto sam napravio EyeGuard
 
-**Autor:** Stanislav Stjepanović (Reconnect Dev)
+**Autor:** Reconnect Dev
 
 EyeGuard nije nastao kao komercijalni softverski projekt — nastao je iz osobne, trogodišnje borbe za očuvanje vlastitog vida.
 
