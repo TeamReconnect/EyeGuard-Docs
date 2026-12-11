@@ -13,6 +13,16 @@
 - **Offline & Local-Only:** Operates without user accounts, telemetry, or internet access; preferences stay strictly on your PC.
 - **Localized Interface:** Available in English, Croatian, German, Italian, and French.
 
+## The Story Behind EyeGuard
+
+EyeGuard was born out of a personal, three-year recovery journey after severe post-operative eye complications — built to encourage healthier screen habits and reduce eye strain during long hours at a computer. Read the full story in your preferred language:
+
+- [Why I Built EyeGuard (English)](./STORY.md)
+- [Zašto sam napravio EyeGuard (Hrvatski)](./STORY_HR.md)
+- [Warum ich EyeGuard entwickelt habe (Deutsch)](./STORY_DE.md)
+- [Perché ho creato EyeGuard (Italiano)](./STORY_IT.md)
+- [Pourquoi j'ai créé EyeGuard (Français)](./STORY_FR.md)
+
 ## Legal & Privacy
 
 - [End User License Agreement (English)](./EULA.md)
@@ -32,5 +42,4 @@ For general questions, bug reports, or multi-device commercial licensing inquiri
 
 - **Developer:** Stanislav Stjepanović (Reconnect Dev)
 - **Email:** teamreconnected@gmail.com
-- **GitHub Issues:** [Open a Support Issue] https://github.com/TeamReconnect/EyeGuard-Docs
-
+- **GitHub Issues:** [Open a Support Issue](https://github.com)
