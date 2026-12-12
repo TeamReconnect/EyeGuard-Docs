@@ -43,4 +43,4 @@ If you have any questions, feedback, or licensing inquiries regarding EyeGuard, 
 
 - **Developer:** Stanislav Stjepanović (Reconnect Dev)
 - **Email:** teamreconnected@gmail.com
-- **GitHub Issues:** https://github.com/TeamReconnect/EyeGuard-Docs
+- **GitHub Issues:** https://github.com/TeamReconnect/EyeGuard-Docs/issues
