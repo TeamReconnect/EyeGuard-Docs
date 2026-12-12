@@ -2,18 +2,24 @@
 
 ![EyeGuard — Screen Filter & Break Timer](./eyeguard-preview.png)
 
-**EyeGuard** is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
+**EyeGuard** (`v1.5.2`) is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
 
 **Developer:** Stanislav Stjepanović (Reconnect Dev)
 
 ## Overview & Capabilities
 
-- **Adaptive Break Prompts:** Configurable work timers that detect natural pauses in keyboard or mouse activity before prompting a break.
-- **Visual Eye Exercises:** Seven guided eye relaxation movements (such as Figure Eight, Clock Face, Near/Far Focus, and four additional routines).
+- **Adaptive Break Prompts:** Configurable work timers that detect natural pauses in keyboard or mouse activity before prompting a break, with an optional gentle chime when a break prompt appears and when rest ends.
+- **Visual Eye Exercises:** Seven guided eye relaxation movements (such as Horizontal & Vertical Scan, Slow Blinking, Figure Eight, Clock Face, Near/Far Focus, and more) with full-screen support.
 - **Multi-Monitor Screen Filter:** Flicker-free warm colour adjustment, brightness dimming, and gentle contrast transitions across all connected displays.
-- **Automatic Game Detection:** Pauses screen overlays and defers break prompts whenever fullscreen games are running.
+- **Automatic Game Detection:** Automatically pauses screen overlays and defers break prompts whenever external fullscreen games are running.
 - **Offline & Local-Only:** Operates without user accounts, telemetry, or internet access; preferences stay strictly on your PC.
 - **Localized Interface:** Available in English, Croatian, German, Italian, and French.
+
+## Latest Release — v1.5.2
+
+- **Eye Exercise Refinements:** Full symmetrical path and marker rendering for *Horizontal & Vertical Scan* and smooth eyelid clipping for *Slow Blinking*.
+- **Smarter Break Alerts:** Faster response to natural typing pauses (`10 s` idle threshold, `45 s` max defer) and immediate audio chime notification when the break prompt appears.
+- **Fullscreen Detection Fix:** Prevents EyeGuard's own fullscreen exercise window from triggering Auto-Gaming Mode.
 
 ## The Story Behind EyeGuard
 
@@ -45,3 +51,17 @@ For general questions, bug reports, or multi-device commercial licensing inquiri
 - **Developer:** Stanislav Stjepanović (Reconnect Dev)
 - **Email:** teamreconnected@gmail.com
 - **GitHub Issues:** [Open a Support Issue](https://github.com/TeamReconnect/EyeGuard-Docs/issues)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
