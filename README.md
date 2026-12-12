@@ -44,4 +44,4 @@ For general questions, bug reports, or multi-device commercial licensing inquiri
 
 - **Developer:** Stanislav Stjepanović (Reconnect Dev)
 - **Email:** teamreconnected@gmail.com
-- **GitHub Issues:** [Open a Support Issue](https://github.com)
+- **GitHub Issues:** [Open a Support Issue](https://github.com/TeamReconnect/EyeGuard-Docs/issues)
