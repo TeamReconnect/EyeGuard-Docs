@@ -1,6 +1,6 @@
 # Informativa sulla Privacy per EyeGuard
 
-**Data di entrata in vigore:** 11 dicembre 2026  
+**Data di entrata in vigore:** 12 dicembre 2026  
 **Sviluppatore:** Stanislav Stjepanović (Reconnect Dev)
 
 ## 1. Panoramica
