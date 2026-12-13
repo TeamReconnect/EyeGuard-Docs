@@ -1,6 +1,6 @@
 # EyeGuard — Official Documentation & Support
 
-![EyeGuard — Screen Filter & Break Timer]
+**EyeGuard — Screen Filter & Break Timer**
 <p align="center">
   <img src="./eyeguard-preview.png" alt="EyeGuard v1.5.2 — Main Dashboard & Screen Filter" width="820" />
 </p>
