@@ -1,6 +1,6 @@
 # Privacy Policy for EyeGuard
 
-**Effective Date:** December 11, 2026  
+**Effective Date:** December 12, 2026  
 **Developer:** Stanislav Stjepanović (Reconnect Dev)
 
 ## 1. Overview
