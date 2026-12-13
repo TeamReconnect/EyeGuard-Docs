@@ -1,6 +1,6 @@
 # Datenschutzerklärung für EyeGuard
 
-**Datum des Inkrafttretens:** 11. Dezember 2026  
+**Datum des Inkrafttretens:** 12. Dezember 2026  
 **Entwickler:** Stanislav Stjepanović (Reconnect Dev)
 
 ## 1. Überblick
