@@ -1,6 +1,6 @@
 # Politique de Confidentialité pour EyeGuard
 
-**Date d'entrée en vigueur :** 11 décembre 2026  
+**Date d'entrée en vigueur :** 12 décembre 2026  
 **Développeur :** Stanislav Stjepanović (Reconnect Dev)
 
 ## 1. Aperçu
