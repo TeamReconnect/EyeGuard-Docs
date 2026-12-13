@@ -1,6 +1,6 @@
 # Contrat de Licence Utilisateur Final (CLUF / EULA) pour EyeGuard
 
-**Date d'entrée en vigueur :** 11 décembre 2026  
+**Date d'entrée en vigueur :** 12 décembre 2026  
 **Développeur / Éditeur :** Stanislav Stjepanović (Reconnect Dev)
 
 Veuillez lire attentivement le présent Contrat de Licence Utilisateur Final (« Contrat ») avant d'installer ou d'utiliser l'application de bureau **EyeGuard: Screen Filter & Break Timer** (« EyeGuard », « Logiciel »). En téléchargeant, installant ou utilisant le Logiciel, vous acceptez d'être lié par les termes du présent Contrat.
