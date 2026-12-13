@@ -1,6 +1,6 @@
 # Politika privatnosti za EyeGuard
 
-**Datum stupanja na snagu:** 11. prosinca 2026.  
+**Datum stupanja na snagu:** 12. prosinca 2026.  
 **Razvojni programer:** Stanislav Stjepanović (Reconnect Dev)
 
 ## 1. Opći pregled
