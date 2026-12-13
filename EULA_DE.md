@@ -1,6 +1,6 @@
 # Endbenutzer-Lizenzvereinbarung (EULA) für EyeGuard
 
-**Datum des Inkrafttretens:** 11. Dezember 2026  
+**Datum des Inkrafttretens:** 12. Dezember 2026  
 **Entwickler / Herausgeber:** Stanislav Stjepanović (Reconnect Dev)
 
 Bitte lesen Sie diese Endbenutzer-Lizenzvereinbarung („Vereinbarung“) sorgfältig durch, bevor Sie die Desktop-Anwendung **EyeGuard: Screen Filter & Break Timer** („EyeGuard“, „Software“) installieren oder verwenden. Durch das Herunterladen, Installieren oder Verwenden der Software erklären Sie sich mit den Bedingungen dieser Vereinbarung einverstanden.
