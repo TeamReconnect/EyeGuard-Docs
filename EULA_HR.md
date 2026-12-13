@@ -1,6 +1,6 @@
 # Licencni ugovor za krajnjeg korisnika (EULA) za EyeGuard
 
-**Datum stupanja na snagu:** 11. prosinca 2026.  
+**Datum stupanja na snagu:** 12. prosinca 2026.  
 **Razvojni programer / Izdavač:** Stanislav Stjepanović (Reconnect Dev)
 
 Molimo vas da pažljivo pročitate ovaj Licencni ugovor za krajnjeg korisnika („Ugovor“) prije instaliranja ili korištenja računalne aplikacije **EyeGuard: Screen Filter & Break Timer** („EyeGuard“, „Softver“). Preuzimanjem, instaliranjem ili korištenjem Softvera pristajete na uvjete ovog Ugovora.
