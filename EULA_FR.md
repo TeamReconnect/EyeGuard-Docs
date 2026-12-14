@@ -48,13 +48,32 @@ Le présent Contrat est en vigueur jusqu'à sa résiliation. Vos droits en vertu
 
 ## 7. Logiciels tiers et licences Open Source
 
-EyeGuard intègre des composants logiciels open source tiers. Ces composants vous sont concédés sous licence selon leurs propres conditions respectives, et rien dans le présent Contrat ne limite vos droits en vertu de toute licence open source applicable, ni ne vous accorde de droits qui prévalent sur ces conditions.
+EyeGuard intègre les composants logiciels open source tiers répertoriés ci-dessous. Ces composants vous sont concédés sous licence selon leurs propres conditions respectives, et rien dans le présent Contrat ne limite vos droits en vertu de toute licence open source applicable, ni ne vous accorde de droits qui prévalent sur ces conditions.
 
 ### Electron
-```text
-Copyright (c) Electron contributors
-Copyright (c) 2013–2020 GitHub Inc.
+* **Licence :** Licence MIT
+* **Droits d'auteur :** Copyright (c) Electron contributors, Copyright (c) 2013–2020 GitHub Inc.
+* **Site web :** [https://electronjs.org](https://electronjs.org)
 
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+### Chromium & V8
+* **Licence :** Licence BSD 3-Clause et autres licences open source
+* **Droits d'auteur :** Copyright (c) The Chromium Authors
+* **Remarque :** Les textes complets des licences pour Chromium et les bibliothèques tierces intégrées sont distribués avec l'application dans le fichier `LICENSES.chromium.html`.
+
+### Node.js
+* **Licence :** Licence MIT
+* **Droits d'auteur :** Copyright (c) Node.js contributors
+* **Site web :** [https://nodejs.org](https://nodejs.org)
+
+```text
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
