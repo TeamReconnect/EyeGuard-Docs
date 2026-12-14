@@ -41,23 +41,33 @@ EyeGuard was born out of a personal, three-year recovery journey after severe po
 
 ## Legal & Privacy
 
+### End User License Agreement (EULA)
 - [End User License Agreement (English)](./EULA.md)
 - [Licencni ugovor za krajnjeg korisnika (Hrvatski)](./EULA_HR.md)
 - [Endbenutzer-Lizenzvereinbarung (Deutsch)](./EULA_DE.md)
 - [Contratto di Licenza con l'Utente Finale (Italiano)](./EULA_IT.md)
 - [Contrat de Licence Utilisateur Final (Français)](./EULA_FR.md)
+
+### Privacy Policy
 - [Privacy Policy (English)](./PRIVACY.md)
 - [Politika privatnosti (Hrvatski)](./PRIVACY_HR.md)
 - [Datenschutzerklärung (Deutsch)](./PRIVACY_DE.md)
 - [Informativa sulla Privacy (Italiano)](./PRIVACY_IT.md)
 - [Politique de Confidentialité (Français)](./PRIVACY_FR.md)
 
+### Third-Party Software Notices
+- [Third-Party Software Notices (English)](./THIRD-PARTY-NOTICES.md)
+- [Obavijesti o softveru trećih strana (Hrvatski)](./THIRD-PARTY-NOTICES_HR.md)
+- [Hinweise zu Software von Drittanbietern (Deutsch)](./THIRD-PARTY-NOTICES_DE.md)
+- [Note sul software di terze parti (Italiano)](./THIRD-PARTY-NOTICES_IT.md)
+- [Mentions relatives aux logiciels tiers (Français)](./THIRD-PARTY-NOTICES_FR.md)
+
 ## Support & Contact
 
 For general questions, bug reports, or multi-device commercial licensing inquiries:
 
 - **Developer:** Stanislav Stjepanović (Reconnect Dev)
-- **Email:** teamreconnected@gmail.com
+- **Email:** [teamreconnected@gmail.com](mailto:teamreconnected@gmail.com)
 - **GitHub Issues:** [Open a Support Issue](https://github.com/TeamReconnect/EyeGuard-Docs/issues)
 
 
