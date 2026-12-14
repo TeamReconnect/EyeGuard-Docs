@@ -48,13 +48,32 @@ Ovaj Ugovor ostaje na snazi do raskida. Vaša prava prema ovoj licenci automatsk
 
 ## 7. Softver trećih strana i licence otvorenog koda
 
-EyeGuard uključuje softverske komponente otvorenog koda trećih strana. Te su vam komponente licencirane pod njihovim vlastitim licencnim uvjetima i ništa u ovom Ugovoru ne ograničava vaša prava niti vam daje prava koja zamjenjuju uvjete bilo koje primjenjive licence otvorenog koda.
+EyeGuard uključuje dolje navedene softverske komponente otvorenog koda (open-source) trećih strana. Te su vam komponente licencirane pod njihovim vlastitim licencnim uvjetima i ništa u ovom Ugovoru ne ograničava vaša prava niti vam daje prava koja zamjenjuju uvjete bilo koje primjenjive licence otvorenog koda.
 
 ### Electron
-```text
-Copyright (c) Electron contributors
-Copyright (c) 2013–2020 GitHub Inc.
+* **Licenca:** MIT licenca
+* **Autorska prava:** Copyright (c) Electron contributors, Copyright (c) 2013–2020 GitHub Inc.
+* **Web stranica:** [https://electronjs.org](https://electronjs.org)
 
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+### Chromium & V8
+* **Licenca:** BSD 3-Clause licenca i druge licence otvorenog koda
+* **Autorska prava:** Copyright (c) The Chromium Authors
+* **Napomena:** Potpuni tekstovi licenci za Chromium i priložene biblioteke trećih strana distribuiraju se zajedno s aplikacijom u datoteci `LICENSES.chromium.html`.
+
+### Node.js
+* **Licenca:** MIT licenca
+* **Autorska prava:** Copyright (c) Node.js contributors
+* **Web stranica:** [https://nodejs.org](https://nodejs.org)
+
+```text
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
