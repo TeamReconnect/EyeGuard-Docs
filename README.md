@@ -2,12 +2,12 @@
 
 **EyeGuard — Screen Filter & Break Timer**
 <p align="center">
-  <img src="https://githubusercontent.com" alt="EyeGuard v1.5.2 — Main Dashboard & Screen Filter" width="820" />
+  <img src="eyeguard-preview.png" alt="EyeGuard v1.5.2 — Main Dashboard & Screen Filter" width="820" />
 </p>
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="EyeGuard — Guided Eye Relaxation Exercise" width="405" />
-  <img src="[https://githubusercontent.com](https://github.com/TeamReconnect/EyeGuard-Docs/blob/main/eyeguard-Night-filter-mode.png)" alt="EyeGuard — Night Clock Face Exercise" width="405" />
+  <img src="eyeguard-exercise.png" alt="EyeGuard — Guided Eye Relaxation Exercise" width="405" />
+  <img src="eyeguard-Night-filter-mode.png" alt="EyeGuard — Night Clock Face Exercise" width="405" />
 </p>
 
 **EyeGuard** (`v1.5.2`) is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
