@@ -24,6 +24,7 @@ All application preferences, colour filter profiles, and 30-day break statistics
 - **Application Operation:** EyeGuard makes zero outbound network requests during normal operation.
 - **Microsoft Store:** When you purchase or download EyeGuard via the Microsoft Store, Microsoft processes transaction and licensing data in accordance with the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement). The Developer does not receive your personal account details from this process.
 - **Support Requests:** If you contact us directly via email, we use your email address and the content of your message solely to respond to your inquiry. We do not share it with third parties and do not use it for marketing.
+- **GitHub Issues:** If you report a problem through GitHub Issues, your report, your GitHub username, and anything you attach are publicly visible and are processed by GitHub in accordance with the [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Please do not post personal information or log files containing personal paths in public issues; use email instead.
 
 ## 5. Children's Privacy
 EyeGuard does not knowingly collect any personal information from anyone, including children, because it collects no personal information at all.
