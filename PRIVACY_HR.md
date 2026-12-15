@@ -24,6 +24,7 @@ Sve postavke aplikacije, profili filtera boja i statistika pauza za 30 dana pohr
 - **Rad aplikacije:** EyeGuard ne šalje nikakve odlazne mrežne zahtjeve tijekom normalnog rada.
 - **Microsoft Store:** Kada kupite ili preuzmete EyeGuard putem Microsoft Storea, Microsoft obrađuje podatke o transakciji i licenciranju u skladu s [Microsoftovom izjavom o privatnosti](https://privacy.microsoft.com/privacystatement). Programer iz tog procesa ne prima vaše osobne podatke o računu.
 - **Zahtjevi za podršku:** Ako nas izravno kontaktirate e-poštom, vašu adresu e-pošte i sadržaj poruke koristimo isključivo za odgovor na vaš upit. Ne dijelimo ih s trećim stranama niti ih koristimo u marketinške svrhe.
+- **GitHub Issues:** Ako problem prijavite putem GitHub Issues, vaša prijava, vaše GitHub korisničko ime i sve što priložite javno su vidljivi, a GitHub ih obrađuje u skladu sa [GitHubovom izjavom o privatnosti](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Molimo da u javnim prijavama ne objavljujete osobne podatke ni zapisnike s osobnim putanjama; za to koristite e-poštu.
 
 ## 5. Privatnost djece
 EyeGuard svjesno ne prikuplja osobne podatke ni od koga, uključujući djecu, jer uopće ne prikuplja osobne podatke.
