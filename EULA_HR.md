@@ -14,6 +14,12 @@ Stanislav Stjepanović (Reconnect Dev) („Programer”) daje vam osobnu ili pos
 * Korištenje Softvera u poslovnom okruženju na vašim licenciranim uređajima dopušteno je ovom licencom.
 * Masovna uvođenja na razini poduzeća ili organizacije te svaki oblik redistribucije zahtijevaju zasebnu komercijalnu volumensku licencu od Programera.
 
+**Jednokratna kupnja:** Softver se nudi kao jednokratna („Lifetime”) kupnja.
+  „Lifetime” znači da licenca ne istječe i ne zahtijeva pretplatu ni ponavljajuća
+  plaćanja. Traje tijekom životnog vijeka Softvera kao proizvoda koji nudi
+  Programer, podložno odjeljku 6. Ako Programer prekine Softver, već instalirane
+  verzije nastavljaju raditi izvan mreže.
+
 ## 2. Intelektualno vlasništvo i ograničenja
 
 Softver se licencira, a ne prodaje. Osim komponenti otvorenog koda trećih strana koje podliježu vlastitim licencama navedenima u odjeljku 8, sva prava, vlasništvo i interesi u vezi sa Softverom (uključujući vlasnički izvorni kod, dizajn, grafiku i korisničko sučelje) ostaju isključivo vlasništvo Stanislava Stjepanovića (Reconnect Dev). *Copyright © 2026 Stanislav Stjepanović (Reconnect Dev). Sva prava pridržana.*
