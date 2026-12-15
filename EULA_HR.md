@@ -14,7 +14,7 @@ Stanislav Stjepanović (Reconnect Dev) („Programer”) daje vam osobnu ili pos
 * Korištenje Softvera u poslovnom okruženju na vašim licenciranim uređajima dopušteno je ovom licencom.
 * Masovna uvođenja na razini poduzeća ili organizacije te svaki oblik redistribucije zahtijevaju zasebnu komercijalnu volumensku licencu od Programera.
 
-**Jednokratna kupnja:** Softver se nudi kao jednokratna („Lifetime”) kupnja.
+***Jednokratna kupnja:** Softver se nudi kao jednokratna („Lifetime”) kupnja.
   „Lifetime” znači da licenca ne istječe i ne zahtijeva pretplatu ni ponavljajuća
   plaćanja. Traje tijekom životnog vijeka Softvera kao proizvoda koji nudi
   Programer, podložno odjeljku 6. Ako Programer prekine Softver, već instalirane
