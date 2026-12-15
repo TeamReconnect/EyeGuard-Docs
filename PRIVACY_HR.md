@@ -21,7 +21,7 @@ Sve postavke aplikacije, profili filtera boja i statistika pauza za 30 dana pohr
 - Postavke možete u bilo kojem trenutku vratiti na zadane unutar aplikacije opcijom **Reset defaults** ili potpuno ukloniti sve pohranjene podatke deinstalacijom aplikacije i brisanjem njezine lokalne konfiguracijske mape.
 
 ## 4. Pristup mreži i platforme trećih strana
-- **Rad aplikacije:** EyeGuard ne šalje nikakve odlazne mrežne zahtjeve tijekom normalnog rada.
+- **Rad aplikacije:** EyeGuard ne šalje nikakve odlazne mrežne zahtjeve tijekom normalnog rada. Poveznice u dijalogu O programu otvaraju se u vašem zadanom pregledniku samo kada ih kliknete.
 - **Microsoft Store:** Kada kupite ili preuzmete EyeGuard putem Microsoft Storea, Microsoft obrađuje podatke o transakciji i licenciranju u skladu s [Microsoftovom izjavom o privatnosti](https://privacy.microsoft.com/privacystatement). Programer iz tog procesa ne prima vaše osobne podatke o računu.
 - **Zahtjevi za podršku:** Ako nas izravno kontaktirate e-poštom, vašu adresu e-pošte i sadržaj poruke koristimo isključivo za odgovor na vaš upit. Ne dijelimo ih s trećim stranama niti ih koristimo u marketinške svrhe.
 - **GitHub Issues:** Ako problem prijavite putem GitHub Issues, vaša prijava, vaše GitHub korisničko ime i sve što priložite javno su vidljivi, a GitHub ih obrađuje u skladu sa [GitHubovom izjavom o privatnosti](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). Molimo da u javnim prijavama ne objavljujete osobne podatke ni zapisnike s osobnim putanjama; za to koristite e-poštu.
