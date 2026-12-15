@@ -103,7 +103,7 @@ Programer može povremeno ažurirati ovaj Ugovor, na primjer radi odraza novih f
 
 * **Djelomična ništavost:** Ako se bilo koja odredba ovog Ugovora pokaže neprovedivom, preostale odredbe ostaju na snazi.
 * **Cjelokupni sporazum:** Ovaj Ugovor, zajedno s Politikom privatnosti, predstavlja cjelokupni sporazum između vas i Programera u vezi sa Softverom.
-* **Jezici:** Ovaj Ugovor pruža se na više jezika radi pogodnosti. U slučaju bilo kakvog neslaganja prevladava engleska verzija, osim ako obvezni propisi vaše zemlje prebivališta zahtijevaju drukčije.
+* **Jezici:** Ovaj Ugovor dostupan je na engleskom i hrvatskom jeziku. U slučaju bilo kakvog neslaganja prevladava engleska verzija, osim ako obvezni propisi vaše zemlje prebivališta zahtijevaju drukčije.
 
 ## 11. Kontakt
 
