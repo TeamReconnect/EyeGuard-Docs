@@ -1,57 +1,65 @@
-# Licencni ugovor s krajnjim korisnikom (EULA) za EyeGuard
+# Licencni ugovor za krajnjeg korisnika (EULA) za EyeGuard
 
-**Datum stupanja na snagu:** 12. prosinca 2026.  
-**Razvojni programer / Izdavač:** Stanislav Stjepanović (Reconnect Dev)
+**Datum stupanja na snagu:** 15. prosinca 2026.  
+**Razvojni programer / izdavač:** Stanislav Stjepanović (Reconnect Dev)
 
-Molimo vas da pažljivo pročitate ovaj Licencni ugovor s krajnjim korisnikom („Ugovor“) prije instaliranja ili korištenja desktop aplikacije **EyeGuard: Screen Filter & Break Timer** („EyeGuard“, „Softver“). Preuzimanjem, instaliranjem ili korištenjem Softvera pristajete na uvjete ovog Ugovora.
+Molimo pažljivo pročitajte ovaj Licencni ugovor za krajnjeg korisnika („Ugovor”) prije instalacije ili korištenja desktop aplikacije **EyeGuard: Screen Filter & Break Timer** („EyeGuard”, „Softver”). Preuzimanjem, instaliranjem ili korištenjem Softvera pristajete na uvjete ovog Ugovora. Ako se ne slažete, nemojte instalirati niti koristiti Softver.
 
 ---
 
-## 1. Dodjela licence
+## 1. Odobrenje licence
 
-Stanislav Stjepanović (Reconnect Dev) („Razvojni programer“) dodjeljuje vam osobnu ili komercijalnu, neekskluzivnu, neprenosivu i opozivu licencu za instaliranje i korištenje Softvera na Windows uređajima u vašem vlasništvu ili pod vašom kontrolom, u skladu s pravilima korištenja navedenim u Uvjetima prodaje trgovine Microsoft Store (ili na jednom (1) Windows računalu za samostalne izravne licence).
+Stanislav Stjepanović (Reconnect Dev) („Programer”) daje vam osobnu ili poslovnu, neisključivu, neprenosivu i opozivu licencu za instalaciju i korištenje Softvera na Windows uređajima u vašem vlasništvu ili pod vašom kontrolom, nabavljenim putem Microsoft Storea i u skladu s pravilima korištenja Microsoft Storea (trenutno do deset (10) uređaja po korisničkom računu).
 
-* Korištenje Softvera u komercijalnom okruženju na vašim licenciranim uređajima dopušteno je ovom licencom.
-* Masovna implementacija na razini cijelog poduzeća ili organizacije te bilo koji oblik daljnje distribucije zahtijevaju zasebnu komercijalnu količinsku licencu Razvojnog programera.
+* Korištenje Softvera u poslovnom okruženju na vašim licenciranim uređajima dopušteno je ovom licencom.
+* Masovna uvođenja na razini poduzeća ili organizacije te svaki oblik redistribucije zahtijevaju zasebnu komercijalnu volumensku licencu od Programera.
 
 ## 2. Intelektualno vlasništvo i ograničenja
 
-Softver se licencira, a ne prodaje. Osim komponenti otvorenog koda (open-source) trećih strana koje podliježu svojim odgovarajućim licencama kako je navedeno u Odjeljku 7, sva prava, vlasništvo i interesi nad Softverom (uključujući vlasnički izvorni kod, dizajn, grafiku i korisničko sučelje) ostaju isključivo vlasništvo Stanislava Stjepanovića (Reconnect Dev) *(Autorska prava © 2026. Stanislav Stjepanović (Reconnect Dev). Sva prava pridržana.)*.
+Softver se licencira, a ne prodaje. Osim komponenti otvorenog koda trećih strana koje podliježu vlastitim licencama navedenima u odjeljku 8, sva prava, vlasništvo i interesi u vezi sa Softverom (uključujući vlasnički izvorni kod, dizajn, grafiku i korisničko sučelje) ostaju isključivo vlasništvo Stanislava Stjepanovića (Reconnect Dev). *Copyright © 2026 Stanislav Stjepanović (Reconnect Dev). Sva prava pridržana.*
 
 Slažete se da nećete:
-* Kopirati, mijenjati, prilagođavati, prevoditi ili stvarati izvedena djela temeljena na vlasničkim dijelovima Softvera.
-* Provoditi obrnuti inženjering (reverse engineering), dekompilirati, rastavljati ili pokušavati izdvojiti izvorni kod Softvera, osim u mjeri u kojoj je to izričito dopušteno važećim zakonom ili licencama otvorenog koda trećih strana.
-* Iznajmljivati, davati u zakup, posuđivati, prodavati, redistribuirati ili podlicencirati Softver bilo kojoj trećoj strani.
-* Uklanjati ili mijenjati bilo kakve obavijesti o autorskim pravima ili vlasništvu unutar Softvera.
 
-## 3. Zdravstveno i medicinsko odricanje od odgovornosti
+* kopirati, mijenjati, prilagođavati, prevoditi niti izrađivati izvedena djela na temelju vlasničkih dijelova Softvera,
+* provoditi obrnuti inženjering, dekompilirati, rastavljati niti pokušavati izdvojiti izvorni kod Softvera, osim u mjeri u kojoj je to izričito dopušteno važećim zakonom ili licencama otvorenog koda trećih strana,
+* iznajmljivati, davati u zakup, posuđivati, prodavati, redistribuirati niti podlicencirati Softver trećim osobama,
+* uklanjati niti mijenjati obavijesti o autorskim pravima ili vlasničke oznake u Softveru.
+
+## 3. Zdravstvena i medicinska odricanja
 
 EyeGuard je alat za dobrobit i produktivnost, a ne medicinski proizvod.
 
-* Softver je osmišljen isključivo kako bi vas podsjetio na redovite pauze od ekrana, ponudio jednostavne vježbe opuštanja očiju i primijenio filtre boja ekrana radi vizualne udobnosti.
-* Ne dijagnosticira, ne liječi, ne izliječuje niti sprječava bilo kakvo medicinsko stanje ili bolest oka (poput sindroma računalnog vida, kratkovidnosti ili kroničnog naprezanja očiju).
-* Uvijek se posavjetujte s kvalificiranim stručnjakom za njegu očiju ili liječnikom u vezi s bilo kakvim problemima s vidom ili zdravljem.
+* Softver je namijenjen isključivo podsjećanju na redovite pauze od ekrana, nudi jednostavne vježbe opuštanja očiju i primjenjuje filtere boja zaslona radi vizualne udobnosti.
+* Ne dijagnosticira, ne liječi, ne ublažava niti sprječava nikakvo medicinsko stanje ili stanje oka (kao što su sindrom računalnog vida, kratkovidnost ili kronični umor očiju).
+* Ako tijekom korištenja vježbi za oči ili filtera zaslona osjetite nelagodu, glavobolju, vrtoglavicu ili bilo kakvu promjenu vida, prestanite koristiti dotičnu funkciju i obratite se kvalificiranom stručnjaku za oči ili liječniku.
+* Uvijek se posavjetujte s kvalificiranim stručnjakom za oči ili liječnikom u vezi s bilo kakvim problemima s vidom ili zdravljem.
 
-## 4. Odricanje od jamstava („U viđenom stanju“)
+## 4. Odricanje od jamstava („Kakav jest”)
 
-Softver se pruža **„U VIĐENOM STANJU“** („AS IS“) i **„KAKO JE DOSTUPAN“** („AS AVAILABLE“), bez ikakvog jamstva, izričitog ili prešutnog. Razvojni programer ne jamči da će Softver raditi bez pogrešaka, bez prekida ili da će biti kompatibilan sa svim hardverskim i softverskim konfiguracijama.
+U najvećoj mjeri dopuštenoj važećim zakonom, Softver se pruža **„KAKAV JEST”** i **„KAKAV JE DOSTUPAN”**, bez ikakvog jamstva, izričitog ili podrazumijevanog. Programer ne jamči da će Softver biti bez pogrešaka, neprekidan ili kompatibilan sa svim hardverskim i softverskim konfiguracijama.
 
 ## 5. Ograničenje odgovornosti i mjerodavno pravo
 
-U najvećoj mjeri dopuštenoj važećim zakonom, Razvojni programer neće biti odgovoran za bilo kakvu neizravnu, slučajnu, posebnu ili posljedičnu štetu (uključujući gubitak podataka, gubitak produktivnosti ili hardverske probleme) koja proizlazi iz korištenja ili nemogućnosti korištenja Softvera.
+U najvećoj mjeri dopuštenoj važećim zakonom, Programer nije odgovoran za bilo kakvu neizravnu, slučajnu, posebnu ili posljedičnu štetu (uključujući gubitak podataka, gubitak produktivnosti ili probleme s hardverom) koja proizlazi iz korištenja ili nemogućnosti korištenja Softvera.
 
-Ovaj Ugovor podliježe zakonima **Republike Hrvatske** i tumači se u skladu s njima, ne dovodeći u pitanje obvezna prava zaštite potrošača koja se primjenjuju u vašoj zemlji prebivališta.
+Ništa u ovom Ugovoru ne isključuje niti ograničava odgovornost koja se prema važećem zakonu ne može isključiti ili ograničiti, uključujući odgovornost za namjeru ili grubu nepažnju te za smrt ili tjelesnu ozljedu uzrokovanu nepažnjom.
 
-## 6. Raskid ugovora
+Ovaj Ugovor uređuje se i tumači u skladu sa zakonima **Republike Hrvatske**, ne dovodeći u pitanje obvezna prava zaštite potrošača koja se primjenjuju u vašoj zemlji prebivališta.
 
-Ovaj Ugovor ostaje na snazi do raskida. Vaša prava prema ovoj licenci automatski prestaju bez prethodne obavijesti ako se ne pridržavate bilo koje od njezinih odredbi. Nakon raskida morate prestati s daljnjim korištenjem Softvera i deinstalirati sve kopije sa svojih uređaja.
+## 6. Prestanak
 
-## 7. Softver trećih strana i licence otvorenog koda
+Ovaj Ugovor vrijedi do prestanka. Vaša prava iz ove licence automatski prestaju, bez prethodne obavijesti, ako ne poštujete bilo koji od njezinih uvjeta. Nakon prestanka morate prestati koristiti Softver i deinstalirati sve kopije s vaših uređaja.
 
-EyeGuard uključuje dolje navedene softverske komponente otvorenog koda (open-source) trećih strana. Te su vam komponente licencirane pod njihovim vlastitim licencnim uvjetima i ništa u ovom Ugovoru ne ograničava vaša prava niti vam daje prava koja zamjenjuju uvjete bilo koje primjenjive licence otvorenog koda.
+## 7. Privatnost
+
+Korištenje Softvera podliježe i našoj [Politici privatnosti](https://github.com/TeamReconnect/EyeGuard-Docs/blob/main/PRIVACY_HR.md).
+
+## 8. Softver trećih strana i licence otvorenog koda
+
+EyeGuard uključuje komponente softvera otvorenog koda trećih strana navedene u nastavku. Te su komponente licencirane vama prema vlastitim licencnim uvjetima, a ništa u ovom Ugovoru ne ograničava vaša prava prema tim licencama niti vam daje prava koja ih nadilaze.
 
 ### Electron
-* **Licenca:** MIT licenca
+* **Licenca:** MIT License
 * **Autorska prava:** Copyright (c) Electron contributors, Copyright (c) 2013–2020 GitHub Inc.
 * **Web stranica:** [https://electronjs.org](https://electronjs.org)
 
@@ -63,13 +71,13 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### Chromium & V8
-* **Licenca:** BSD 3-Clause licenca i druge licence otvorenog koda
+### Chromium i V8
+* **Licenca:** BSD 3-Clause License i druge licence otvorenog koda
 * **Autorska prava:** Copyright (c) The Chromium Authors
-* **Napomena:** Potpuni tekstovi licenci za Chromium i priložene biblioteke trećih strana distribuiraju se zajedno s aplikacijom u datoteci `LICENSES.chromium.html`.
+* **Napomena:** Potpuni tekstovi licenci za Chromium i uključene biblioteke trećih strana distribuiraju se uz aplikaciju u datoteci `LICENSES.chromium.html`.
 
 ### Node.js
-* **Licenca:** MIT licenca
+* **Licenca:** MIT License
 * **Autorska prava:** Copyright (c) Node.js contributors
 * **Web stranica:** [https://nodejs.org](https://nodejs.org)
 
@@ -81,10 +89,20 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## 8. Kontakt
+## 9. Izmjene ovog Ugovora
 
-Ako imate bilo kakvih pitanja, povratnih informacija ili upita o licenciranju u vezi s aplikacijom EyeGuard, Razvojnog programera možete kontaktirati putem:
+Programer može povremeno ažurirati ovaj Ugovor, na primjer radi odraza novih funkcija ili zakonskih zahtjeva. Aktualna verzija uvijek je dostupna putem poveznice u dijalogu „About” u aplikaciji i u popisu aplikacije u Microsoft Storeu. Nastavak korištenja Softvera nakon ažuriranja znači da prihvaćate ažurirani Ugovor.
 
-* **Razvojni programer:** Stanislav Stjepanović (Reconnect Dev)
+## 10. Opće odredbe
+
+* **Djelomična ništavost:** Ako se bilo koja odredba ovog Ugovora pokaže neprovedivom, preostale odredbe ostaju na snazi.
+* **Cjelokupni sporazum:** Ovaj Ugovor, zajedno s Politikom privatnosti, predstavlja cjelokupni sporazum između vas i Programera u vezi sa Softverom.
+* **Jezici:** Ovaj Ugovor pruža se na više jezika radi pogodnosti. U slučaju bilo kakvog neslaganja prevladava engleska verzija, osim ako obvezni propisi vaše zemlje prebivališta zahtijevaju drukčije.
+
+## 11. Kontakt
+
+Ako imate pitanja, povratne informacije ili upite o licenciranju u vezi s EyeGuardom, možete kontaktirati Programera putem:
+
+* **Programer:** Stanislav Stjepanović (Reconnect Dev)
 * **E-pošta:** [teamreconnected@gmail.com](mailto:teamreconnected@gmail.com)
-* **GitHub Issues:** [TeamReconnect/EyeGuard-Docs/issues](https://github.com)
+* **GitHub Issues:** [TeamReconnect/EyeGuard-Docs/issues](https://github.com/TeamReconnect/EyeGuard-Docs/issues)
