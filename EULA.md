@@ -14,6 +14,13 @@ Stanislav Stjepanović (Reconnect Dev) ("Developer") grants you a personal or co
 * Use of the Software in a commercial environment on your licensed device(s) is permitted under this license.
 * Enterprise-wide or organisation-wide bulk deployments and any form of redistribution require a separate commercial volume license from the Developer.
 
+* **One-time purchase:** The Software is offered as a one-time ("Lifetime")
+  purchase. "Lifetime" means the license does not expire and requires no
+  subscription or recurring payment. It lasts for the lifetime of the Software
+  product as offered by the Developer, subject to Section 6. If the Developer
+  discontinues the Software, versions you have already installed continue to
+  work offline.
+
 ## 2. Intellectual Property & Restrictions
 
 The Software is licensed, not sold. Except for third-party open-source components governed by their respective licenses as set forth in Section 8, all rights, title, and interest in and to the Software (including proprietary source code, design, graphics, and user interface) remain the exclusive property of Stanislav Stjepanović (Reconnect Dev). *Copyright © 2026 Stanislav Stjepanović (Reconnect Dev). All rights reserved.*
