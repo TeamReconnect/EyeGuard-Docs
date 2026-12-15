@@ -104,7 +104,7 @@ The Developer may update this Agreement from time to time, for example to reflec
 
 * **Severability:** If any provision of this Agreement is found to be unenforceable, the remaining provisions remain in full effect.
 * **Entire Agreement:** This Agreement, together with the Privacy Policy, is the entire agreement between you and the Developer regarding the Software.
-* **Languages:** This Agreement is provided in several languages for convenience. In case of any discrepancy, the English version prevails, except where mandatory law of your country of residence requires otherwise.
+* **Languages:** This Agreement is available in English and Croatian. In case of any discrepancy, the English version prevails, except where mandatory law of your country of residence requires otherwise.
 
 ## 11. Contact
 
