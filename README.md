@@ -2,23 +2,35 @@
 
 **EyeGuard — Screen Filter & Break Timer**
 <p align="center">
-  <img src="eyeguard-preview.png" alt="EyeGuard v1.5.3 — Main Dashboard & Screen Filter" width="820" />
+  <img src="eyeguard-preview.png" alt="EyeGuard v1.5.4 — Timer & Guided Exercises" width="820" />
+  <br />
+  <img src="eyeguard-preview-2.png" alt="EyeGuard v1.5.4 — Screen Filter & Presets" width="406" />
+  <img src="eyeguard-preview-3.png" alt="EyeGuard v1.5.4 — Statistics & Settings" width="406" />
 </p>
 
-**EyeGuard** (`v1.5.3`) is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
+**EyeGuard** (`v1.5.4`) is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
 
 **Developer:** Stanislav Stjepanović (Reconnect Dev)
 
 ## Overview & Capabilities
 
+- **Clean Three-Tab Workspace:** Organized into *Timer & exercises*, *Screen filter*, and *Statistics & settings* so every control is immediately accessible without scrolling.
 - **Adaptive Break Prompts:** Configurable work timers that detect natural pauses in keyboard or mouse activity before prompting a break, with an optional gentle chime when a break prompt appears and when rest ends.
-- **Visual Eye Exercises:** Seven guided eye relaxation movements (Horizontal & Vertical Scan, Slow Blinking, Figure Eight, Clock Face, Near & Far Focus, Palming, and Diagonal Gaze) with full-screen support.
+- **Visual Eye Exercises:** Seven guided eye relaxation movements (Horizontal & Vertical Scan, Slow Blinking, Figure Eight, Clock Face, Near & Far Focus, Palming, and Diagonal Gaze) with compact, expanded, and full-screen support, plus quick exercise switching.
 - **Multi-Monitor Screen Filter:** Flicker-free warm colour adjustment, brightness dimming, and gentle contrast transitions across all connected displays.
+- **Keyboard-First Shortcuts:** Global hotkeys (`Ctrl + Alt + F` to toggle the filter, `Ctrl + Alt + B` to start a break) and instant `Enter` / `Esc` controls on break prompts.
 - **Automatic Game Detection:** Automatically pauses screen overlays and defers break prompts whenever external fullscreen applications or games are running.
 - **Offline & Local-Only:** Operates without user accounts, telemetry, or internet access; preferences and 30-day statistics stay strictly on your PC.
 - **Localized Interface:** Available in English, Croatian, German, Italian, and French.
 
-## Latest Release — v1.5.3
+## Latest Release — v1.5.4
+
+- **Cleaner Three-Tab Interface:** Reorganized the main window into three focused tabs (*Timer & exercises*, *Screen filter*, and *Statistics & settings*) with balanced window dimensions and a dedicated *Customize screen filter* button.
+- **Enhanced Guided Eye Exercises:** Highlighted the main *Start exercise* button on the home tab, added previous/next arrows to switch between all 7 guided exercises, and enlarged exercise titles and instructions for effortless reading.
+- **Full Keyboard Workflow:** Added a *Keyboard shortcuts* overview card on the home screen and enabled pressing **Enter** to immediately start an exercise when a break prompt appears.
+- **Refined Presets & Labels:** Updated the default *Night* preset (`3900 K`, `85%` brightness, `90%` contrast), clarified filter profile labels (*No filter* vs. *Gaming*), and refined UI translations across all five supported languages.
+
+### Previous Release — v1.5.3
 
 - **Reset Statistics Option:** Added a dedicated **Reset stats** button with a confirmation dialog in the Statistics card, allowing you to clear 30-day break history independently from your app settings.
 - **Window Minimize Fix:** Fixed an issue where minimizing the main window could terminate the application instead of hiding it cleanly to the system tray.
@@ -59,17 +71,4 @@ For general questions, bug reports, or multi-device commercial licensing inquiri
 
 - **Developer:** Stanislav Stjepanović (Reconnect Dev)
 - **Email:** [teamreconnected@gmail.com](mailto:teamreconnected@gmail.com)
-- **GitHub Issues:** [Open a Support Issue](https://github.com/TeamReconnect/EyeGuard-Docs/issues)
-
-
-
-
-
-
-
-
-
-
-
-
-
+- **GitHub Issues:** [Open a Support Issue](https://github.com)
