@@ -1,59 +1,74 @@
-# Endbenutzer-Lizenzvertrag (EULA) für EyeGuard
+# End User License Agreement (EULA) for EyeGuard
 
-**Datum des Inkrafttretens:** 12. Dezember 2026  
-**Entwickler / Herausgeber:** Stanislav Stjepanović (Reconnect Dev)
+**Effective Date:** December 15, 2026  
+**Developer / Publisher:** Stanislav Stjepanović (Reconnect Dev)
 
-Bitte lesen Sie diesen Endbenutzer-Lizenzvertrag („Vertrag“) sorgfältig durch, bevor Sie die Desktop-Anwendung **EyeGuard: Screen Filter & Break Timer** („EyeGuard“, „Software“) installieren oder verwenden. Durch das Herunterladen, Installieren oder Verwenden der Software erklären Sie sich mit den Bedingungen dieses Vertrags einverstanden.
+Please read this End User License Agreement ("Agreement") carefully before installing or using the **EyeGuard: Screen Filter & Break Timer** ("EyeGuard", "Software") desktop application. By downloading, installing, or using the Software, you agree to be bound by the terms of this Agreement. If you do not agree, do not install or use the Software.
 
 ---
 
-## 1. Lizenzgewährung
+## 1. Grant of License
 
-Stanislav Stjepanović (Reconnect Dev) („Entwickler“) gewährt Ihnen eine persönliche oder kommerzielle, nicht-exklusive, nicht übertragbare und widerrufliche Lizenz zur Installation und Nutzung der Software auf Windows-Geräten, die sich in Ihrem Eigentum oder unter Ihrer Kontrolle befinden, in Übereinstimmung mit den Nutzungsregeln der Microsoft Store-Verkaufsbedingungen (oder auf einem (1) Windows-Computer für eigenständige Direktlizenzen).
+Stanislav Stjepanović (Reconnect Dev) ("Developer") grants you a personal or commercial, non-exclusive, non-transferable, and revocable license to install and use the Software on Windows devices owned or controlled by you, acquired through the Microsoft Store and in accordance with the Microsoft Store usage rules (currently up to ten (10) devices per user account).
 
-* Die Nutzung der Software in einer kommerziellen Umgebung auf Ihren lizenzierten Geräten ist im Rahmen dieser Lizenz gestattet.
-* Unternehmens- oder organisationsweite Massenbereitstellungen (Bulk Deployments) sowie jede Form der Weiterverbreitung erfordern eine separate kommerzielle Volumenlizenz des Entwicklers.
+* Use of the Software in a commercial environment on your licensed device(s) is permitted under this license.
+* Enterprise-wide or organisation-wide bulk deployments and any form of redistribution require a separate commercial volume license from the Developer.
 
-## 2. Geistiges Eigentum und Einschränkungen
+* **One-time purchase:** The Software is offered as a one-time ("Lifetime")
+  purchase. "Lifetime" means the license does not expire and requires no
+  subscription or recurring payment. It lasts for the lifetime of the Software
+  product as offered by the Developer, subject to Section 6. If the Developer
+  discontinues the Software, versions you have already installed continue to
+  work offline.
 
-Die Software wird lizenziert, nicht verkauft. Mit Ausnahme von Open-Source-Komponenten von Drittanbietern, die ihren jeweiligen Lizenzen gemäß Abschnitt 7 unterliegen, verbleiben alle Rechte, Titel und Ansprüche an der Software (einschließlich proprietärem Quellcode, Design, Grafiken und Benutzeroberfläche) im ausschließlichen Eigentum von Stanislav Stjepanović (Reconnect Dev) *(Copyright © 2026 Stanislav Stjepanović (Reconnect Dev). Alle Rechte vorbehalten.)*.
+## 2. Intellectual Property & Restrictions
 
-Sie verpflichten sich, Folgendes zu unterlassen:
-* Das Kopieren, Modifizieren, Anpassen, Übersetzen oder Erstellen abgeleiteter Werke auf der Grundlage der proprietären Teile der Software.
-* Das Zurückentwickeln (Reverse Engineering), Dekompilieren, Disassemblieren oder den Versuch, den Quellcode der Software zu extrahieren, außer soweit dies durch geltendes Recht oder Open-Source-Lizenzen von Drittanbietern ausdrücklich gestattet ist.
-* Das Vermieten, Verleasen, Verleihen, Verkaufen, Weiterverbreiten oder Unterlizenzieren der Software an Dritte.
-* Das Entfernen oder Ändern von Urheberrechts- oder Eigentumshinweisen in der Software.
+The Software is licensed, not sold. Except for third-party open-source components governed by their respective licenses as set forth in Section 8, all rights, title, and interest in and to the Software (including proprietary source code, design, graphics, and user interface) remain the exclusive property of Stanislav Stjepanović (Reconnect Dev). *Copyright © 2026 Stanislav Stjepanović (Reconnect Dev). All rights reserved.*
 
-## 3. Gesundheits- und medizinischer Haftungsausschluss
+You agree not to:
 
-EyeGuard ist ein Tool für Wohlbefinden und Produktivität, kein Medizinprodukt.
+* Copy, modify, adapt, translate, or create derivative works based on the proprietary parts of the Software.
+* Reverse engineer, decompile, disassemble, or attempt to extract the source code of the Software, except to the extent expressly permitted by applicable law or third-party open-source licenses.
+* Rent, lease, lend, sell, redistribute, or sublicense the Software to any third party.
+* Remove or alter any copyright or proprietary notices in the Software.
 
-* Die Software dient ausschließlich dazu, Sie an regelmäßige Bildschirmpausen zu erinnern, einfache Augenentspannungsübungen anzubieten und Bildschirmfarbfilter für den visuellen Komfort anzuwenden.
-* Sie diagnostiziert, behandelt, heilt oder verhindert keine medizinischen Beschwerden oder Augenerkrankungen (wie z. B. das Computer-Vision-Syndrom, Kurzsichtigkeit oder chronische Augenbelastung).
-* Konsultieren Sie bei Seh- oder Gesundheitsproblemen stets einen qualifizierten Augenarzt oder Mediziner.
+## 3. Health & Medical Disclaimer
 
-## 4. Gewährleistungsausschluss („Wie besehen“)
+EyeGuard is a wellness and productivity tool, not a medical device.
 
-Die Software wird **„WIE BESEHEN“** („AS IS“) und **„WIE VERFÜGBAR“** („AS AVAILABLE“) ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Der Entwickler übernimmt keine Garantie dafür, dass die Software fehlerfrei, unterbrechungsfrei oder mit allen Hardware- und Softwarekonfigurationen kompatibel ist.
+* The Software is designed solely to remind you to take regular screen breaks, offer simple eye relaxation exercises, and apply screen colour filters for visual comfort.
+* It does not diagnose, treat, cure, or prevent any medical or eye condition (such as Computer Vision Syndrome, myopia, or chronic eye strain).
+* If you experience discomfort, headache, dizziness, or any change in your vision while using the eye exercises or screen filter, stop using the relevant feature and consult a qualified eye care professional or physician.
+* Always consult a qualified eye care professional or physician regarding any vision or health concerns.
 
-## 5. Haftungsbeschränkung und geltendes Recht
+## 4. Disclaimer of Warranties ("As Is")
 
-Soweit nach geltendem Recht maximal zulässig, haftet der Entwickler nicht für indirekte, zufällige, besondere oder Folgeschäden (einschließlich Datenverlust, Produktivitätsverlust oder Hardwareproblemen), die sich aus der Nutzung oder der Unmöglichkeit der Nutzung der Software ergeben.
+To the maximum extent permitted by applicable law, the Software is provided **"AS IS"** and **"AS AVAILABLE"**, without warranty of any kind, express or implied. The Developer does not guarantee that the Software will be error-free, uninterrupted, or compatible with all hardware and software configurations.
 
-Dieser Vertrag unterliegt den Gesetzen der **Republik Kroatien** und ist nach diesen auszulegen, unbeschadet zwingender Verbraucherschutzrechte, die in Ihrem Wohnsitzland gelten.
+## 5. Limitation of Liability & Governing Law
 
-## 6. Kündigung
+To the maximum extent permitted by applicable law, the Developer shall not be liable for any indirect, incidental, special, or consequential damages (including loss of data, loss of productivity, or hardware issues) arising out of the use or inability to use the Software.
 
-Dieser Vertrag gilt bis zu seiner Kündigung. Ihre Rechte aus dieser Lizenz erlöschen automatisch und ohne vorherige Ankündigung, wenn Sie gegen eine der Bedingungen verstoßen. Nach der Kündigung müssen Sie jegliche Nutzung der Software einstellen und alle Kopien von Ihren Geräten deinstallieren.
+Nothing in this Agreement excludes or limits any liability that cannot be excluded or limited under applicable law, including liability for intent or gross negligence, or for death or personal injury caused by negligence.
 
-## 7. Software von Drittanbietern und Open-Source-Lizenzen
+This Agreement shall be governed by and construed in accordance with the laws of the **Republic of Croatia**, without prejudice to any mandatory consumer protection rights applicable in your country of residence.
 
-EyeGuard enthält die unten aufgeführten Open-Source-Softwarekomponenten von Drittanbietern. Diese Komponenten werden Ihnen unter ihren eigenen jeweiligen Lizenzbedingungen lizenziert, und nichts in diesem Vertrag schränkt Ihre Rechte unter einer anwendbaren Open-Source-Lizenz ein oder gewährt Ihnen Rechte, die deren Bedingungen ersetzen.
+## 6. Termination
+
+This Agreement is effective until terminated. Your rights under this license will terminate automatically without notice if you fail to comply with any of its terms. Upon termination, you must cease all use of the Software and uninstall all copies from your device(s).
+
+## 7. Privacy
+
+Your use of the Software is also subject to our [Privacy Policy](https://github.com/TeamReconnect/EyeGuard-Docs/blob/main/PRIVACY.md).
+
+## 8. Third-Party Software & Open Source Licenses
+
+EyeGuard incorporates third-party open-source software components listed below. Those components are licensed to you under their own respective license terms, and nothing in this Agreement limits your rights under, or grants you rights that supersede, the terms of any applicable open-source license.
 
 ### Electron
-* **Lizenz:** MIT-Lizenz
-* **Urheberrecht:** Copyright (c) Electron contributors, Copyright (c) 2013–2020 GitHub Inc.
-* **Webseite:** [https://electronjs.org](https://electronjs.org)
+* **License:** MIT License
+* **Copyright:** Copyright (c) Electron contributors, Copyright (c) 2013–2020 GitHub Inc.
+* **Website:** [https://electronjs.org](https://electronjs.org)
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -64,14 +79,14 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ```
 
 ### Chromium & V8
-* **Lizenz:** BSD-3-Clause-Lizenz und andere Open-Source-Lizenzen
-* **Urheberrecht:** Copyright (c) The Chromium Authors
-* **Hinweis:** Vollständige Lizenztexte für Chromium und gebündelte Bibliotheken von Drittanbietern werden zusammen mit der Anwendung in der Datei `LICENSES.chromium.html` bereitgestellt.
+* **License:** BSD 3-Clause License and other open-source licenses
+* **Copyright:** Copyright (c) The Chromium Authors
+* **Notice:** Full license texts for Chromium and bundled third-party libraries are distributed alongside the application in `LICENSES.chromium.html`.
 
 ### Node.js
-* **Lizenz:** MIT-Lizenz
-* **Urheberrecht:** Copyright (c) Node.js contributors
-* **Webseite:** [https://nodejs.org](https://nodejs.org)
+* **License:** MIT License
+* **Copyright:** Copyright (c) Node.js contributors
+* **Website:** [https://nodejs.org](https://nodejs.org)
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -81,10 +96,20 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-## 8. Kontakt
+## 9. Changes to This Agreement
 
-Wenn Sie Fragen, Feedback oder Lizenzanfragen zu EyeGuard haben, können Sie den Entwickler wie folgt erreichen:
+The Developer may update this Agreement from time to time, for example to reflect new features or legal requirements. The current version is always available at the link in the application's About dialog and in the Microsoft Store listing. Continued use of the Software after an update means you accept the updated Agreement.
 
-* **Entwickler:** Stanislav Stjepanović (Reconnect Dev)
-* **E-Mail:** [teamreconnected@gmail.com](mailto:teamreconnected@gmail.com)
-* **GitHub Issues:** [TeamReconnect/EyeGuard-Docs/issues](https://github.com)
+## 10. General
+
+* **Severability:** If any provision of this Agreement is found to be unenforceable, the remaining provisions remain in full effect.
+* **Entire Agreement:** This Agreement, together with the Privacy Policy, is the entire agreement between you and the Developer regarding the Software.
+* **Languages:** This Agreement is available in English and Croatian. In case of any discrepancy, the English version prevails, except where mandatory law of your country of residence requires otherwise.
+
+## 11. Contact
+
+If you have any questions, feedback, or licensing inquiries regarding EyeGuard, you can reach the Developer via:
+
+* **Developer:** Stanislav Stjepanović (Reconnect Dev)
+* **Email:** [teamreconnected@gmail.com](mailto:teamreconnected@gmail.com)
+* **GitHub Issues:** [TeamReconnect/EyeGuard-Docs/issues](https://github.com/TeamReconnect/EyeGuard-Docs/issues)
