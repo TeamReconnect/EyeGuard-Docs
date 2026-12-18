@@ -15,17 +15,13 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9NK48HJT9M67">
-    <img src="https://shields.io" alt="Download EyeGuard from Microsoft Store" />
+    <img src="[https://img.shields.io/badge/Download%20EyeGuard-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white&label=Microsoft%20Store&color=0078D4" alt="Download EyeGuard from Microsoft Store" />
   </a>
 </p>
 
 <p align="center">
   <strong>Developer:</strong> Stanislav Stjepanović (Reconnect Dev)
 </p>
-
-**EyeGuard** (`v1.5.4`) is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
-
-**Developer:** Stanislav Stjepanović (Reconnect Dev)
 
 ## Overview & Capabilities
 
