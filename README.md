@@ -1,4 +1,4 @@
-# EyeGuard — Official Documentation & Support
+[# EyeGuard — Official Documentation & Support
 
 **EyeGuard — Screen Filter & Break Timer**
 
@@ -21,7 +21,7 @@
 
 <p align="center">
   <strong>Developer:</strong> Stanislav Stjepanović (Reconnect Dev)
-</p>
+</p>](https://apps.microsoft.com/detail/9NK48HJT9M67)
 
 ## Overview & Capabilities
 
