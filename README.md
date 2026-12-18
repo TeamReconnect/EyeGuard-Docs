@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9NK48HJT9M67">
-    <img src="[https://img.shields.io/badge/Download%20EyeGuard-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white&label=Microsoft%20Store&color=0078D4" alt="Download EyeGuard from Microsoft Store" />
+    <img src="https://img.shields.io/badge/Download%20EyeGuard-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white&label=Microsoft%20Store&color=0078D4" alt="Download EyeGuard from Microsoft Store" />
   </a>
 </p>
 
