@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <img src="eyeguard-preview.png" alt="EyeGuard v1.5.4 — Timer & Guided Exercises" width="820" />
+  <img src="assets/eyeguard-preview.png" alt="EyeGuard v1.5.4 — Timer & Guided Exercises" width="820" />
   <br />
-  <img src="eyeguard-preview-2.png" alt="EyeGuard v1.5.4 — Screen Filter & Presets" width="406" />
-  <img src="eyeguard-preview-3.png" alt="EyeGuard v1.5.4 — Statistics & Settings" width="406" />
+  <img src="assets/eyeguard-preview-2.png" alt="EyeGuard v1.5.4 — Screen Filter & Presets" width="406" />
+  <img src="assets/eyeguard-preview-3.png" alt="EyeGuard v1.5.4 — Statistics & Settings" width="406" />
 </p>
 
 ## Overview & Capabilities
