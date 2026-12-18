@@ -1,13 +1,4 @@
-[# EyeGuard — Official Documentation & Support
-
-**EyeGuard — Screen Filter & Break Timer**
-
-<p align="center">
-  <img src="eyeguard-preview.png" alt="EyeGuard v1.5.4 — Timer & Guided Exercises" width="820" />
-  <br />
-  <img src="eyeguard-preview-2.png" alt="EyeGuard v1.5.4 — Screen Filter & Presets" width="406" />
-  <img src="eyeguard-preview-3.png" alt="EyeGuard v1.5.4 — Statistics & Settings" width="406" />
-</p>
+# EyeGuard — Official Documentation & Support
 
 <p align="center">
   <strong>EyeGuard</strong> (<code>v1.5.4</code>) is a Windows desktop utility built to minimize digital eye fatigue using adaptive break alerts, visual relaxation routines, and a smooth warm display overlay.
@@ -20,8 +11,11 @@
 </p>
 
 <p align="center">
-  <strong>Developer:</strong> Stanislav Stjepanović (Reconnect Dev)
-</p>](https://apps.microsoft.com/detail/9NK48HJT9M67)
+  <img src="eyeguard-preview.png" alt="EyeGuard v1.5.4 — Timer & Guided Exercises" width="820" />
+  <br />
+  <img src="eyeguard-preview-2.png" alt="EyeGuard v1.5.4 — Screen Filter & Presets" width="406" />
+  <img src="eyeguard-preview-3.png" alt="EyeGuard v1.5.4 — Statistics & Settings" width="406" />
+</p>
 
 ## Overview & Capabilities
 
